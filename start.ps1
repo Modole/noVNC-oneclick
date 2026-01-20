@@ -127,7 +127,7 @@ function Stop-WebsockifyOnPort([int] $port) {
 
 $listenPort = 6080
 $vncPort = 5900
-$password = 'zhicheng'
+$password = '123456'
 
 $here = Split-Path -Parent $PSCommandPath
 $novncRoot = Join-Path $here 'novnc'
